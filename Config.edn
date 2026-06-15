@@ -1,0 +1,5 @@
+{:sources [{:urls ["https://tracker.orgmode.org/reports/all-open.json"]
+            :name "Org mode ML"
+            :repo "~/src/org-mode"}]
+ :my-addresses ["me@qubuhub.org"]
+ :skip-columns ["owner"]}
